@@ -1,3 +1,1 @@
-1. Feature 1
-2. Feature 2
-3. Feature 3
+[Sprint 1](https://github.com/ElenaSokolova/TestDoc/issues/1)
